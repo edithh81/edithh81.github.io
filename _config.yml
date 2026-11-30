@@ -7,7 +7,7 @@ markdown: kramdown
 
 # graduation page: true = live at /graduation/ with a link on the home page.
 # false = link hidden and /graduation/ sends visitors back home.
-graduation: true
+graduation: false
 
 exclude:
   - README.md
