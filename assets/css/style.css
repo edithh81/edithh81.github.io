@@ -98,6 +98,13 @@ hr.fade {
 .pubs .authors, .pubs .venue { font-size: .87rem; }
 .pubs .venue { color: var(--muted); }
 .pubs .note { font-size: .78rem; color: var(--muted); font-style: italic; }
+.pubs .ptags { display: flex; flex-wrap: wrap; gap: 5px; margin: 3px 0 2px; }
+.pubs .ptag {
+  display: inline-block; font-size: .72rem; line-height: 1.4;
+  padding: 0 7px; border: 1px solid var(--rule); border-radius: 3px;
+  color: var(--bar); background: rgba(52,70,90,.06);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
 .plinks { font-size: .8rem; }
 .plinks a { border: 0; }
 

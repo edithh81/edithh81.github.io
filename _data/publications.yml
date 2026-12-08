@@ -4,6 +4,7 @@
   note: "* equal contribution"
   venue: Web and Big Data (APWeb-WAIM 2026), Springer, pp. 129–145
   year: 2026
+  tags: [recommender-system, graph-neural-networks, subgraph-reasoning]
   links:
     doi: https://doi.org/10.1007/978-981-92-5696-9_9
     bib: /assets/bib/ta2026kiss.bib

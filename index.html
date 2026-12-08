@@ -59,6 +59,7 @@ layout: default
       <span class="authors">{{ pub.authors | replace: p.paper_name, me }}</span>
       {% if pub.note %}<span class="note">{{ pub.note }}</span>{% endif %}
       <span class="venue"><em>{{ pub.venue }}</em>, {{ pub.year }}</span>
+      {% if pub.tags %}<span class="ptags">{% for t in pub.tags %}<span class="ptag">{{ t }}</span>{% endfor %}</span>{% endif %}
       {% if pub.links %}<span class="plinks">{% for l in pub.links %}<a href="{{ l[1] }}">[{{ l[0] }}]</a> {% endfor %}</span>{% endif %}
     </li>
     {% endfor %}
