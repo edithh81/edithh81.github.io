@@ -6,7 +6,7 @@ Retro academic page built with Jekyll.
 - `_data/profile.yml` — name, avatar, birthday, github, email, cv, bio
 - `_data/affiliations.yml` — experience: school, labs, jobs (newest first)
 - `_data/publications.yml` — papers (your name gets underlined automatically)
-- put your photo in `assets/img/`, your CV at `assets/cv.pdf`
+- put your photo in `assets/img/`, your CV at `assets/pdf/cv.pdf`
 - affiliation logos go in `assets/img/logos/` (names set in `affiliations.yml`); missing logos show initials
 
 ## run locally
@@ -23,4 +23,4 @@ open http://localhost:4000
 
 ## use as a template
 Settings → General → tick **Template repository**. others click **Use this template**,
-then edit `_data/*.yml`, swap `assets/img/avatar.jpg`, logos and `assets/cv.pdf`.
+then edit `_data/*.yml`, swap `assets/img/avatar.jpg`, logos and `assets/pdf/cv.pdf`.
