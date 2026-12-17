@@ -14,8 +14,6 @@
 body {
   margin: 0;
   background: var(--paper);
-  background-image: radial-gradient(rgba(0,0,0,.035) 1px, transparent 1px);
-  background-size: 4px 4px;
   color: var(--ink);
   font: 15px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
